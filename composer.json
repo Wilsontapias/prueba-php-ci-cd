@@ -1,6 +1,8 @@
 {
     "name": "wilsontapias/prueba-php-ci-cd",
+    "description": "Proyecto de práctica para aprender CI/CD con PHP.",
     "type": "project",
+    "license": "MIT",
     "require": {
         "php": "^8.3"
     },
